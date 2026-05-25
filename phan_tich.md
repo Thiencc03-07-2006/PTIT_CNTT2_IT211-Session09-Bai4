@@ -1,0 +1,3 @@
+* Dev environment ưu tiên quan sát nhanh và debug: log cần hiển thị realtime qua Console, mức DEBUG giúp lập trình viên thấy chi tiết luồng xử lý mà không cần truy cập file hệ thống.
+* Production environment ưu tiên ổn định và an toàn tài nguyên: log phải được lưu file để truy vết sự cố, nhưng cần cơ chế rolling + retention để tránh đầy ổ cứng và đảm bảo quản trị log dài hạn.
+* Khác biệt cốt lõi: Dev phục vụ phát triển (visibility), Prod phục vụ vận hành (reliability + observability + storage control).
